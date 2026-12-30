@@ -8,7 +8,7 @@ import feedparser
 import requests
 from google import genai
 
-MODELE = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODELE = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 
 # ---------- 1. COLLECTE ----------
