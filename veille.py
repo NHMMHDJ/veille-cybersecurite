@@ -1,8 +1,10 @@
 import os
+import pathlib
 import smtplib
 import ssl
 from datetime import datetime, timedelta, timezone
 from email.mime.text import MIMEText
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -100,7 +102,20 @@ Reponds uniquement avec le HTML, sans balise markdown."""
     return texte.replace("```html", "").replace("```", "").strip()
 
 
-# ---------- 3. ENVOI ----------
+# ---------- 3. ARCHIVE ----------
+
+def archiver(html):
+    jour = datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+    dossier = pathlib.Path("archives")
+    dossier.mkdir(exist_ok=True)
+    page = (
+        '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
+        f"<title>Veille {jour}</title></head><body>{html}</body></html>"
+    )
+    (dossier / f"{jour}.html").write_text(page, encoding="utf-8")
+
+
+# ---------- 4. ENVOI ----------
 
 def envoyer(html):
     exp = os.environ["GMAIL_USER"]
@@ -133,5 +148,7 @@ if __name__ == "__main__":
         + "\n\n## ACTUS SECU\n" + "\n".join(sec)
         + "\n\n## ACTUS TECH\n" + "\n".join(tech)
     )
-    envoyer(resumer(donnees))
+    html = resumer(donnees)
+    archiver(html)
+    envoyer(html)
     print("Mail envoye.")
