@@ -1,0 +1,74 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Veille 2026-12-31</title></head><body><h2>1. Failles activement exploitées (CISA KEV)</h2>
+<ul>
+<li><strong>Trellix HX Console (CVE-2026-107105, CVE-2026-13403, CVE-2026-107101)</strong> : Multiples vulnérabilités (contournement d'authentification, SSRF) permettant à un attaquant distant non authentifié d'exécuter du code ou d'accéder à des informations protégées.</li>
+<li><strong>Broadcom VMware vCenter (CVE-2026-149566)</strong> : Injection de commandes OS dans le workflow sendmail permettant à un admin authentifié d'exécuter du code arbitraire.</li>
+<li><strong>PaperCut NG/MF (CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, CVE-2026-160619)</strong> : Série de failles (authentification faible, contrôle d'accès insuffisant, traversée de chemin, désérialisation) menant à l'exécution de code ou à la modification de paramètres.</li>
+<li><strong>Validator Nu.Validator (CVE-2026-161211)</strong> : Contrôle incorrect de la génération de code permettant l'exécution de commandes arbitraires via un schéma malveillant.</li>
+<li><strong>GLPI / pluginsGLPI (CVE-2026-52728, CVE-2020-15175)</strong> : Injection de code PHP et suppression de fichiers .htaccess protégeant les répertoires.</li>
+<li><strong>CAREL boss Supervisors (CVE-2026-149358)</strong> : Utilisation d'identifiants faibles par défaut pour le compte privilégié.</li>
+<li><strong>SonicWall SMA1000 Appliances (CVE-2026-152654)</strong> : Contournement d'authentification dans l'API REST de la console de management.</li>
+<li><strong>Six Apart Movable Type (CVE-2026-139968)</strong> : Injection de code Perl exécutable à distance.</li>
+<li><strong>Rocket Software Rocket Terminal Emulator (CVE-2026-155261)</strong> : Absence d'authentification permettant l'utilisation de l'application comme proxy TCP.</li>
+</ul>
+
+<h2>2. CVE critiques du jour</h2>
+<ul>
+<li><strong>TRENDnet TEW-673GRU (CVE-2026-161531)</strong> [CVSS 10.0] : Absence d'autorisation dans le gestionnaire HNAP permettant l'exploitation à distance avec exploit public.</li>
+<li><strong>Star Micronics TSP100 (CVE-2026-161538)</strong> [CVSS 10.0] : Présence d'identifiants en dur exploitables à distance.</li>
+<li><strong>Mercury B360G (CVE-2026-161581)</strong> [CVSS 10.0] : Autorisation incorrecte dans le démon de gestion Web permettant une exploitation à distance.</li>
+<li><strong>Universidad de Chile SUCHAI Flight Software (CVE-2026-162122)</strong> [CVSS 10.0] : Injection de commande OS dans le gestionnaire de commandes OBC.</li>
+<li><strong>TOTOLINK A3700R (CVE-2026-162178)</strong> [CVSS 9.9] : Dépassement de tampon basé sur la pile (stack-based buffer overflow) via l'analyseur de bail VPN.</li>
+<li><strong>Linux Kernel (CVE-2026-157741, CVE-2026-157840)</strong> [CVSS 9.8] : Vulnérabilités critiques dans la gestion des skbs zero-copy XDP et le traitement des erreurs ICMP IPv4/IPv6.</li>
+<li><strong>jiuwenswarm (CVE-2026-162065)</strong> [CVSS 9.8] : Absence d'authentification dans le serveur sandbox JiuwenBox permettant la gestion non autorisée des conteneurs.</li>
+<li><strong>resource-agents / redis (CVE-2026-162399)</strong> [CVSS 9.8] : Traitement non sécurisé de la réponse INFO permettant l'exécution de commandes en root.</li>
+<li><strong>openDCIM (CVE-2026-162566)</strong> [CVSS 9.8] : Contournement d'authentification acceptant des identifiants d'urgence par défaut.</li>
+<li><strong>Craftplan (CVE-2026-162574)</strong> [CVSS 9.8] : Attribution incorrecte de privilèges permettant la création de comptes administrateurs.</li>
+<li><strong>Youtube-dl-REST (CVE-2026-162577)</strong> [CVSS 9.8] : Injection de commandes OS dans le gestionnaire de sous-titres.</li>
+<li><strong>Robustel M1200 (CVE-2026-71999)</strong> [CVSS 9.8] : Injection de commandes OS en root via le point de terminaison weblogin.</li>
+<li><strong>Tenda AC6 (CVE-2026-162192)</strong> [CVSS 9.1] : Dépassement de tampon basé sur la pile dans la bibliothèque libCfm.so.</li>
+<li><strong>BaaRai ARTEX (CVE-2026-162819)</strong> [CVSS 9.3] : Évasion de sandbox permettant l'exécution de code JavaScript côté serveur via des outils Playwright MCP.</li>
+</ul>
+
+<h2>3. Alertes et avis CERT-FR</h2>
+<ul>
+<li><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/">Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)</a></li>
+<li><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/">Multiples vulnérabilités dans les produits VMware (25 novembre 2026)</a></li>
+<li><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/">Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)</a></li>
+<li><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/">Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)</a></li>
+</ul>
+
+<h2>4. Actus cybersécurité</h2>
+<ul>
+<li><a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">Princess Cruises phishing emails use real customer booking data</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">Apache Software Foundation discloses breach, resets credentials</a></li>
+<li><a href="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</a></li>
+<li><a href="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</a></li>
+<li><a href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</a></li>
+<li><a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Happy 17th Birthday to KrebsOnSecurity.com</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></li>
+<li><a href="https://isc.sans.edu/diary/rss/33662">People Remember how you Make them Feel</a></li>
+<li><a href="https://isc.sans.edu/diary/rss/33660">ISC Stormcast For Tuesday, December 29th, 2026</a></li>
+<li><a href="https://isc.sans.edu/diary/rss/33658">Scan or Attack? 51 ToolShell Requests Hit My Honeypot</a></li>
+<li><a href="https://isc.sans.edu/diary/rss/33656">Wireshark 5.0.1 Released</a></li>
+</ul>
+
+<h2>5. Innovations tech</h2>
+<ul>
+<li><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">2026 was the year that AI changed security forever</a></li>
+<li><a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/">PBS station learned “important lessons” after losing access to 50TB of data</a></li>
+<li><a href="https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/">A new era of meaner, stealthier payment card skimming attacks is dawning</a></li>
+<li><a href="https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/">One of the most critical Windows vulnerabilities ever keeps getting hammered</a></li>
+<li><a href="https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/">VMware now requires “entitlement-verified logins” to access support articles</a></li>
+<li><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</a></li>
+<li><a href="https://csrc.nist.gov/projects/crypto-transitions">NIST – Cryptographic Algorithm Transitions</a></li>
+<li><a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why/">RSS is the best social media network/platform/protocol, here's why</a></li>
+<li><a href="https://chuck.is/usb-c/">Down the USB-C rabbit hole</a></li>
+<li><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></li>
+<li><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></li>
+<li><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a></li>
+</ul><h2>Statistiques</h2><p><img src="kev_semaine.png" alt="kev_semaine" style="max-width:100%"></p><p><img src="kev_editeurs.png" alt="kev_editeurs" style="max-width:100%"></p></body></html>
